@@ -22,17 +22,18 @@ If you don't want to use CocoaPods you can install the SDK manually by following
 Check the **"Copy items into destination group's folder (if needed)"** option.
 
 2. Add the following frameworks and libraries to your project if they are not already present:
-	- CoreLocation.framework
-	- CoreBluetooth.framework
-	- CoreData.framework
-	- PassKit.framework
-	- SystemConfiguration.framework
-	- MobileCoreServices.framework
-	- UIKit.framework
-	- CoreGraphics.framework
-	- Foundation.framework
-	- AdSupport.framework
-	- libz.dylib
+    - CoreLocation.framework
+    - CoreBluetooth.framework
+    - CoreData.framework
+    - PassKit.framework
+    - SystemConfiguration.framework
+    - MobileCoreServices.framework
+    - UIKit.framework
+    - CoreGraphics.framework
+    - Foundation.framework
+    - AdSupport.framework
+    - UserNotifications
+    - libz.dylib
 
   If you don't know how to add an Apple framework to your project [follow these instructions.](https://developer.apple.com/library/ios/recipes/xcode_help-project_editor/Articles/AddingaLibrarytoaTarget.html#//apple_ref/doc/uid/TP40010155-CH17)
   
