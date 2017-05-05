@@ -28,7 +28,8 @@ If completionBlock is called with `YES` then SDK will call (if implemented)
 
 ```
 - (void)ubudu:(UbuduSDK *)ubuduSDK executeNotificationRequest:(UNNotificationRequest *)notificationRequest triggeredBy:(UbuduTriggerSource)trigger;
-``` (iOS 10)
+```
+(iOS 10)
 
 or
 
@@ -46,9 +47,11 @@ If after some custom processing the developer wants to perform default actions d
 (pre iOS 10)
 
 or
+
 ```
 [[UbuduSDK sharedInstance] executeLocalNotificationActions:notificationRequest];
 ```
+
 (iOS 10)
 
 It sends back the notification to the SDK so it can trigger the right actions linked to the notification (open a web view, passbook pass or a deep link) and post `open_notif` type of analytic log meaning that the notification has been really opened by the user. After calling this the rule handling is over.
