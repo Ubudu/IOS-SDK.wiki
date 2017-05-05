@@ -54,4 +54,11 @@ or
 
 (iOS 10)
 
-It sends back the notification to the SDK so it can trigger the right actions linked to the notification (open a web view, passbook pass or a deep link) and post `open_notif` type of analytic log meaning that the notification has been really opened by the user. After calling this the rule handling is over.
+It sends back the notification to the SDK so it can trigger the right actions linked to the notification (open a web view, passbook pass or a deep link) and post `open_notif` type of analytic log meaning that the notification has been really opened by the user. After calling this the rule handling is over. Because of that it is a good idea to call that method for instance from:
+
+```
+- (void)userNotificationCenter:(UNUserNotificationCenter *)center didReceiveNotificationResponse:(UNNotificationResponse *)response withCompletionHandler:(void(^)())completionHandler
+```
+
+ 
+
