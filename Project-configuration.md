@@ -1,6 +1,6 @@
 ## Project configuration
 
-### Location authorization
+### Location authorization in iOS 8 - 10
 
 Since **iOS 8.0** it is required to add an entry to the *Info.plist* file that indicates wich location authorization is required by your app:
 
@@ -26,6 +26,19 @@ If you decide to support exclusively the "When In Use" mode then add only the `N
 ```objective-c
 [UbuduSDK sharedInstance].requestWhenInUseAuthorization = YES;
 ```
+
+### Location authorization in iOS 11
+
+If you want to support only "When In Use" mode - nothing changes. However, `NSLocationWhenInUseUsageDescription` key should be added in all cases.  `Always` mode need additional `NSLocationAlwaysAndWhenInUseUsageDescription` key. 
+
+```
+Warning: asking for "Always" access without providing NSLocationWhenInUseUsageDescription will not work. In that case you might see the following log in your console:
+
+This app has attempted to access privacy-sensitive data without a usage description. The app's Info.plist must contain both NSLocationAlwaysAndWhenInUseUsageDescription and NSLocationWhenInUseUsageDescription keys with string values explaining to the user how the app uses this data
+```
+
+`NSLocationAlwaysUsageDescription` key is now needed only for a backward compatibility. It is not needed for iOS 11.
+
 
 ##### Remarks
 
