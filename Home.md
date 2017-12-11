@@ -1,4 +1,4 @@
-# iOS Contextual Interactions SDK - v1.23.3
+# iOS Contextual Interactions SDK - v1.24.0
 
 For information on pricing, features, examples and our fantastic
 iBeacon compatible beacons please check our web-site
@@ -17,10 +17,10 @@ The `UbuduSDK` library is to be used in all applications connecting to Ubudu geo
 ## System and hardware requirements
 #### For iBeacon related features:
 
-- iOS 7.0 or higher (IOS 7.1.2 or iOS 8.0+ recommended)
+- iOS 8.0 or higher. However we support actively last 3 major iOS releases (which means iOS 9, 10 and 11 at the moment)
 - iPhone 4S / iPad 3rd generation / iPad mini / iPod touch 5th generation, or any more recent device
 
 #### For geofencing:
 
-- iOS 7.0 or higher
+- iOS 8.0 or higher. However we support actively last 3 major iOS releases (which means iOS 9, 10 and 11 at the moment)
 - iPhone 4 or more recent
