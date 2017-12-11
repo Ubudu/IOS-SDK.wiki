@@ -39,9 +39,3 @@ You should provide a description of one or two line(s) of why you need to access
 Warning: if you fail to properly provide the required key then the location access alert 
 won't be displayed and your app will never get access to the location of the user.
 ```
-
-### Other capabilities
-
-If you plan to use the Passbook feature of the SDK in your application you should enable the corresponding capability in the **"Capabilities"** tab of XCode.
-
-![](https://github.com/Ubudu/IOS-SDK/blob/master/__media-files/images/passbook_capability.png)
